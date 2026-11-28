@@ -1,6 +1,5 @@
 {
     "name": "munkireport/printer",
     "description": "Module for munkireport.",
-    "license": "MIT",
-    "version": "3.3.0-RC1"
+    "license": "MIT"
 }

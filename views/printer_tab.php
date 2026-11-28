@@ -1,17 +1,7 @@
 
 <div id="printer-tab"></div>
 
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/printer/printer" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/printer/printer" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-<h2><i class="fa fa-print"></i> <span data-i18n="printer.tab_title"></span></h2>
+<h2><span data-i18n="printer.tab_title"></span></h2>
 
 <div id="printer-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
