@@ -1,6 +1,7 @@
 
 <div id="printer-tab"></div>
-<h2 data-i18n="printer.tab_title"></h2>
+
+<h2><span data-i18n="printer.tab_title"></span></h2>
 
 <div id="printer-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
