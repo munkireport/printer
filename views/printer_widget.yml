@@ -2,6 +2,7 @@ type: scrollbox
 widget_id: printers-widget
 api_url: /module/printer/get_printers
 i18n_title: printer.printers
+i18n_tooltip: printer.tooltips.printers
 icon: fa-print
 listing_link: /show/listing/printer/printers
 search_key: name

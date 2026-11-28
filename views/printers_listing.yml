@@ -1,0 +1,18 @@
+i18n_title: printer.printers
+js_link: module/printer/js/printer
+not_null_column: printer.name
+table:
+  - column: machine.computer_name
+    i18n_header: listing.computername
+    formatter: formatPrinterClientDetail
+    tab_link: printer-tab
+  - column: reportdata.serial_number
+    i18n_header: serial
+  - {i18n_header: printer.name, column: printer.name}
+  - {i18n_header: printer.ppd, column: printer.ppd}
+  - {i18n_header: printer.driver_version, column: printer.driver_version}
+  - {i18n_header: printer.default_set, column: printer.default_set, formatter: formatPrinterDefaultSet}
+  - {i18n_header: printer.printer_status, column: printer.printer_status, formatter: formatPrinterStatus}
+  - {i18n_header: printer.shared, column: printer.shared, formatter: formatPrinterShared}
+  - {i18n_header: printer.est_job_count, column: printer.est_job_count}
+  - {i18n_header: printer.url, column: printer.URL}
